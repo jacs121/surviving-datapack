@@ -1,0 +1,36 @@
+{
+    "pools": [
+        {
+            "entries": [
+                {
+                    "functions": [
+                        {
+                            "components": {
+                                "consumable": {
+                                    "animation": "drink",
+                                    "consume_seconds": 1.75,
+                                    "has_consume_particles": false,
+                                    "sound": "item.honey_bottle.drink"
+                                },
+                                "item_model": "potion",
+                                "item_name": "Pure Water Bottle",
+                                "max_stack_size": 8,
+                                "use_remainder": {
+                                    "id": "glass_bottle"
+                                },
+                                "custom_data": {
+                                    "surviving_datapack":{"hydration": "Pure Water Bottle"}
+                                },
+                                "rarity": "common"
+                            },
+                            "function": "set_components"
+                        }
+                    ],
+                    "name": "command_block",
+                    "type": "item"
+                }
+            ],
+            "rolls": 1
+        }
+    ]
+}

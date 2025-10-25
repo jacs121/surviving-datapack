@@ -1,0 +1,32 @@
+{
+    "criteria": {
+        "used": {
+            "conditions": {
+                "item": {
+                    "components": {
+                        "consumable": {
+                            "animation": "drink",
+                            "consume_seconds": 1.75,
+                            "has_consume_particles": false,
+                            "sound": "item.honey_bottle.drink"
+                        },
+                        "item_model": "potion",
+                        "item_name": "Pure Water Bottle",
+                        "max_stack_size": 8,
+                        "use_remainder": {
+                            "id": "glass_bottle"
+                        },
+                        "custom_data": {
+                            "surviving_datapack":{"hydration": "Pure Water Bottle"}
+                        },
+                        "rarity": "common"
+                    }
+                }
+            },
+            "trigger": "consume_item"
+        }
+    },
+    "rewards": {
+        "function": "surviving_datapack_hydration:pure_water_bottle/use"
+    }
+}

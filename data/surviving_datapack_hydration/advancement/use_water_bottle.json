@@ -1,0 +1,20 @@
+{
+    "criteria": {
+        "used": {
+            "conditions": {
+                "item": {
+                    "items": "potion",
+                    "predicates": {
+                        "potion_contents": [
+                            "water"
+                        ]
+                    }
+                }
+            },
+            "trigger": "consume_item"
+        }
+    },
+    "rewards": {
+        "function": "surviving_datapack_hydration:water_bottle/use"
+    }
+}

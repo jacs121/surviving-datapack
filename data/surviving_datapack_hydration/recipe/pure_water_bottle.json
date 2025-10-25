@@ -1,0 +1,25 @@
+{
+    "type": "campfire_cooking",
+    "ingredient": "potion",
+    "result": {
+        "id": "command_block",
+        "components": {
+            "consumable": {
+                "animation": "drink",
+                "consume_seconds": 1.75,
+                "has_consume_particles": false,
+                "sound": "item.honey_bottle.drink"
+            },
+            "item_model": "potion",
+            "item_name": "Pure Water Bottle",
+            "use_remainder": {
+                "id": "glass_bottle"
+            },
+            "max_stack_size": 8,
+            "custom_data": {
+                "surviving_datapack":{"hydration": "Pure Water Bottle"}
+            },
+            "rarity": "common"
+        }
+    }
+}

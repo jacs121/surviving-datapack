@@ -1,0 +1,2 @@
+scoreboard objectives add survivingDatapack.sleepDeprivation.daysSinceLastRest dummy
+scoreboard objectives add survivingDatapack.sleepDeprivation.SleepTimer dummy

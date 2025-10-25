@@ -1,0 +1,3 @@
+attribute @s knockback_resistance modifier add surviving_datapack:hydration.cancel_damage_knockback 9999 add_value
+damage @s 2 surviving_datapack_hydration:dehydration
+attribute @s knockback_resistance modifier remove surviving_datapack:hydration.cancel_damage_knockback

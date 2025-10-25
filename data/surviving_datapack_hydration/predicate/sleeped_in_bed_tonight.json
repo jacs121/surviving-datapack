@@ -1,0 +1,22 @@
+[
+    {
+        "condition": "entity_properties",
+        "entity": "this",
+        "predicate": {
+            "type_specific": {
+                "stats": [
+                    {
+                        "stat": "time_since_rest",
+                        "type": "custom",
+                        "value": 1
+                    }
+                ],
+                "type": "player"
+            }
+        }
+    },
+    {
+        "condition": "time_check",
+        "value": 0
+    }
+]

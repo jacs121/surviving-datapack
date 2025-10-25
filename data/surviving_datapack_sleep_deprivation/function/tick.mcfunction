@@ -1,0 +1,3 @@
+execute as @a store result score @s survivingDatapack.sleepDeprivation.SleepTimer run data get entity @s SleepTimer
+execute as @a[scores={survivingDatapack.sleepDeprivation.SleepTimer=101}] if predicate {"condition": "time_check","value": 0, period: 2400} run scoreboard players set @s survivingDatapack.sleepDeprivation.daysSinceLastRest 0
+execute as @a[scores={survivingDatapack.sleepDeprivation.SleepTimer=0}] if predicate {"condition": "time_check","value": 0, period: 2400} run scoreboard players add @s survivingDatapack.sleepDeprivation.daysSinceLastRest 1

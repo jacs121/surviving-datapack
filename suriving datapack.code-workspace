@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../../../../resourcepacks/suriving datapack"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "surviving datapack"
+	}
+}
