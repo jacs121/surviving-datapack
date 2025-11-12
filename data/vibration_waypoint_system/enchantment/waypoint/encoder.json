@@ -1,0 +1,16 @@
+{
+  "description": "Waypoint Encoder",
+  "supported_items": "minecraft:recovery_compass",
+  "weight": 1,
+  "max_level": 5,
+  "min_cost": {
+    "base": 3,
+    "per_level_above_first": 1
+  },
+  "max_cost": {
+    "base": 3,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 0,
+  "slots": []
+}

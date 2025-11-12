@@ -1,0 +1,9 @@
+scoreboard objectives add survivingDatapack.vibrationWaypointSystem.vibrationPointer.beatTimer dummy
+
+scoreboard objectives add survivingDatapack.vibrationWaypointSystem.math dummy
+scoreboard objectives add survivingDatapack.vibrationWaypointSystem.constant dummy
+
+scoreboard players set #2 survivingDatapack.vibrationWaypointSystem.constant 2
+scoreboard players set #1000 survivingDatapack.vibrationWaypointSystem.constant 1000
+scoreboard players set #10000 survivingDatapack.vibrationWaypointSystem.constant 10000
+scoreboard players set #lcg survivingDatapack.vibrationWaypointSystem.constant 1103515245

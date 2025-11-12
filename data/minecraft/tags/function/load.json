@@ -1,6 +1,6 @@
 {
     "values": [
         "surviving_datapack_hydration:load",
-        "surviving_datapack_sleep_deprivation:load"
+        "vibration_waypoint_system:load"
     ]
 }

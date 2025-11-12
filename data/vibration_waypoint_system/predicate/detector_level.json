@@ -1,0 +1,40 @@
+{
+    "condition": "any_of",
+    "terms": [
+        {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "nbt": "{Item:{id:\"minecraft:recovery_compass\", components:{\"minecraft:enchantments\":{\"vibration_waypoint_system:waypoint/encoder\":1}}}}"
+            }
+        },
+        {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "nbt": "{Item:{id:\"minecraft:recovery_compass\", components:{\"minecraft:enchantments\":{\"vibration_waypoint_system:waypoint/encoder\":2}}}}"
+            }
+        },
+        {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "nbt": "{Item:{id:\"minecraft:recovery_compass\", components:{\"minecraft:enchantments\":{\"vibration_waypoint_system:waypoint/encoder\":3}}}}"
+            }
+        },
+        {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "nbt": "{Item:{id:\"minecraft:recovery_compass\", components:{\"minecraft:enchantments\":{\"vibration_waypoint_system:waypoint/encoder\":4}}}}"
+            }
+        },
+        {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "nbt": "{Item:{id:\"minecraft:recovery_compass\", components:{\"minecraft:enchantments\":{\"vibration_waypoint_system:waypoint/encoder\":5}}}}"
+            }
+        }
+    ]
+}
